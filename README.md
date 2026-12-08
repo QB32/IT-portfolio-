@@ -52,6 +52,83 @@ I am actively pursuing opportunities in:
 ## Certifications & Experience
 
 This portfolio complements my technical certifications, internship experience, and exposure to enterprise IT tools by providing documented, hands-on examples of administrative, troubleshooting, networking, and security tasks.
+# Project 01 - Help Desk Ticket Resolution
+
+## Objective
+
+Demonstrate the complete lifecycle of a help desk ticket, including ticket review, prioritization, assignment, troubleshooting, resolution, documentation, and closure using a simulated enterprise ticketing system.
+
+## Scenario
+
+The objective of this project was to manage support tickets through a structured help desk process while applying troubleshooting techniques and documenting resolutions. Tasks included prioritizing incidents, assigning tickets to appropriate support personnel, researching solutions through a knowledge base, resolving user issues, and documenting corrective actions.
+
+## Technologies Used
+
+- osTicket
+- Windows Administration Tools
+- Help Desk Ticketing Systems
+- Knowledge Base Documentation
+
+## Skills Demonstrated
+
+- Incident Management
+- Ticket Prioritization
+- Ticket Assignment
+- Troubleshooting Methodology
+- End User Support
+- Knowledge Base Utilization
+- Resolution Documentation
+- Ticket Closure Procedures
+
+## Project Workflow
+
+### 1. Review Incoming Tickets
+Support requests were reviewed and assessed based on urgency and business impact.
+
+### 2. Prioritize and Route Incidents
+Tickets were assigned priority levels and routed to appropriate support teams.
+
+### 3. Research Solutions
+Knowledge base documentation was utilized to identify appropriate remediation procedures.
+
+### 4. Resolve User Issue
+Administrative actions were performed to restore access and recover user data.
+
+### 5. Validate Resolution
+The issue was verified to ensure the corrective actions successfully resolved the problem.
+
+### 6. Document and Close Ticket
+Resolution notes were documented and the incident was formally closed.
+
+## Outcome
+
+Successfully managed and resolved support incidents while following structured help desk processes commonly used in enterprise IT environments.
+
+## Screenshots
+
+### Open Ticket Queue
+*A potentially unsafe link has been removed*
+
+### Review Ticket Priority
+*A potentially unsafe link has been removed*
+
+### Update Ticket Priority
+*A potentially unsafe link has been removed*
+
+### Assign Ticket to Level 1 Support
+*A potentially unsafe link has been removed*
+
+### Assign Ticket to Agent
+*A potentially unsafe link has been removed*
+
+### Knowledge Base Research
+*A potentially unsafe link has been removed*
+
+### Restore Deleted File
+*A potentially unsafe link has been removed*
+
+### Resolve and Close Ticket
+*A potentially unsafe link has been removed*
 
 Thank you for taking the time to review my work.
 - **Email:** booneqadir@gmail.com  
