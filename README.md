@@ -580,7 +580,7 @@ Reviewed and configured firewall settings to improve network security.
 
 Configured network segmentation between LAN, WAN, and Guest networks.
 
-**Screenshot:** `05-Configure-NAT-And-Network-Zones.png`<img width="843" height="471" alt="Configure-NAT-And-Network-Zones png" src="https://github.com/user-attachments/assets/05d4de2b-a317-4d77-99ed-393930669002" />
+<img width="843" height="471" alt="Configure-NAT-And-Network-Zones png" src="https://github.com/user-attachments/assets/05d4de2b-a317-4d77-99ed-393930669002" />
 
 
 ---
@@ -589,7 +589,7 @@ Configured network segmentation between LAN, WAN, and Guest networks.
 
 Configured encrypted management access for secure administration.
 
-**Screenshot:** `06-Secure-Router-With-HTTPS.png`<img width="860" height="471" alt="Secure-Router-With-HTTPS png" src="https://github.com/user-attachments/assets/1dd94eb1-e5c4-4d77-aff3-f6c0be441558" />
+<img width="860" height="471" alt="Secure-Router-With-HTTPS png" src="https://github.com/user-attachments/assets/1dd94eb1-e5c4-4d77-aff3-f6c0be441558" />
 
 
 ---
@@ -616,7 +616,7 @@ Mapped the wireless network to the internal LAN infrastructure.
 
 Implemented WPA3 wireless encryption to secure network access.
 
-**Screenshot:** `09-Configure-WPA3-Wireless-Security.png`<img width="855" height="474" alt="Configure-WPA3-Wireless-Security png" src="https://github.com/user-attachments/assets/96ae0c55-b694-409e-a606-aff4cb131b42" />
+<img width="855" height="474" alt="Configure-WPA3-Wireless-Security png" src="https://github.com/user-attachments/assets/96ae0c55-b694-409e-a606-aff4cb131b42" />
 
 
 ---
@@ -670,7 +670,7 @@ Configured a port forwarding rule to provide controlled external access to an in
 
 Validated successful access to the published service through the configured port forwarding rule.
 
-**Screenshot:** `15-Verify-Published-Web-Service.png`<img width="856" height="469" alt="Verify-Published-Web-Service png" src="https://github.com/user-attachments/assets/55c55891-701c-4be2-8015-a150550514f8" />
+<img width="856" height="469" alt="Verify-Published-Web-Service png" src="https://github.com/user-attachments/assets/55c55891-701c-4be2-8015-a150550514f8" />
 
 
 ---
