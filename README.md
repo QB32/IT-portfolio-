@@ -1,48 +1,59 @@
-# Qadir Boone — Help Desk / IT Support
+# IT Support & Systems Administration Portfolio
 
-**Documentation and recreated lab work demonstrating troubleshooting, Windows support, and help desk fundamentals.**
+Welcome to my IT portfolio.
 
-## Table of Contents
-- Overview
-- Purpose
-- Skills Demonstrated
-- Projects
-- How to Use
-- Compliance
-- Contact
+This repository showcases hands-on projects completed in virtual lab environments and enterprise-style scenarios focused on technical support, Windows administration, Active Directory, networking, and security. Each project includes documentation, screenshots, configuration steps, validation testing, and lessons learned.
 
-## Overview
-This repository demonstrates hands‑on experience with Help Desk and Desktop Support tasks. Work shown here is based on recreated environments inspired by CompTIA CertMaster labs, performed on my own systems and written in my own words.
-
-## Purpose
-Showcase realistic troubleshooting workflows, technical documentation, and basic automation useful for Tier 1/Tier 2 support roles.
+My goal is to build practical experience that mirrors real-world IT operations while developing skills used by Help Desk Technicians, Desktop Support Specialists, Systems Administrators, and Network Support professionals.
 
 ## Skills Demonstrated
-- **Help Desk / Support:** Ticket triage; remote support; password resets; account provisioning; MFA troubleshooting  
-- **Hardware:** PC builds; component replacement; imaging; BIOS configuration  
-- **Software:** Windows 10/11; Office 365; Active Directory; ServiceNow  
-- **Networking:** TCP/IP basics; DHCP; DNS; subnetting; VPN troubleshooting  
-- **Security Tools:** Azure AD; Proofpoint; CyberArk EPM; CrowdStrike; LastPass; VirusTotal  
-- **Tools:** CertMaster Labs; Visual Studio Code; Remote Desktop; Teams Admin; Outlook Admin
+
+- Help Desk & Ticket Management
+- Windows Workstation Administration
+- Active Directory User & Computer Management
+- Group Policy Reporting
+- PowerShell Administration
+- Network Troubleshooting
+- DHCP & DNS Management
+- Wireless Network Administration
+- Firewall Configuration
+- NAT & Port Forwarding
+- VPN Configuration
+- Endpoint Security
+- Security Group Administration
+- Logon Script Deployment
+- Documentation & Technical Reporting
 
 ## Projects
-Each folder contains a README with steps, commands, screenshots, and lessons learned.
 
-- `windows-troubleshooting-cases` — Case studies: Wi‑Fi connectivity, Outlook sync, slow PC, printer issues.  
-- `powershell-helpdesk-tools` — Useful scripts and a cheat sheet for common support tasks.  
-- `active-directory-user-management` — Scripts and documentation for user creation, group assignment, and password resets.  
-- `pc-imaging-and-deployment` — Imaging steps, BIOS/PXE notes, post‑image checklist.  
-- `networking-fundamentals-labs` — Ping/traceroute/DNS troubleshooting examples.
+### Project 01 – Help Desk Ticket Resolution
+Performed ticket triage, prioritization, assignment, troubleshooting, documentation, and incident closure using a simulated enterprise ticketing system.
 
-## How to Use
-1. Browse the project folders.  
-2. Open the project README for step‑by‑step instructions.  
-3. Run scripts in a test environment only. Do not run on production systems without review.
+### Project 02 – Windows Workstation Administration
+Configured Windows systems, managed services, deployed endpoint security software, configured networking, implemented VPN connectivity, and performed workstation optimization.
 
-## Compliance
-All content in this repository is my own work. It does **not** include CompTIA proprietary materials, exam questions, or CertMaster platform screenshots. Lab scenarios were recreated on personal VMs and documented in my own words.
+### Project 03 – Active Directory User, Computer, and Group Administration
+Created and managed user accounts, domain-joined systems, administered security groups, deployed logon scripts, managed organizational units, and generated Group Policy reports.
 
-## Contact
+### Project 04 – SOHO Router Security & Network Administration
+Configured DHCP reservations, wireless networks, WPA3 security, guest network segmentation, firewall policies, HTTPS administration, NAT settings, and port forwarding while validating connectivity and service availability.
+
+## Career Focus
+
+I am actively pursuing opportunities in:
+
+- Help Desk Technician
+- IT Support Specialist
+- Desktop Support Technician
+- Systems Support Technician
+- Junior Systems Administrator
+- Junior Network Support Technician
+
+## Certifications & Experience
+
+This portfolio complements my technical certifications, internship experience, and exposure to enterprise IT tools by providing documented, hands-on examples of administrative, troubleshooting, networking, and security tasks.
+
+Thank you for taking the time to review my work.
 - **Email:** booneqadir@gmail.com  
 - **Phone:** 206-305-6114  
 - **LinkedIn:** www.linkedin.com/in/qadir-boone-5719542b9
