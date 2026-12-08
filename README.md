@@ -1,3 +1,4 @@
+
 # IT Support & Systems Administration Portfolio
 
 Welcome to my IT portfolio.
@@ -104,31 +105,36 @@ Resolution notes were documented and the incident was formally closed.
 
 Successfully managed and resolved support incidents while following structured help desk processes commonly used in enterprise IT environments.
 
-## Screenshots
+<img width="774" height="449" alt="1" src="https://github.com/user-attachments/assets/e4d6f195-b7cd-4b64-a378-980273aac431" />
+
 
 ### Open Ticket Queue
-*A potentially unsafe link has been removed*
+<img width="1706" height="952" alt="2" src="https://github.com/user-attachments/assets/df8f4d13-794d-4c76-b76f-82eab57a9ea8" />
 
 ### Review Ticket Priority
-*A potentially unsafe link has been removed*
+
+<img width="809" height="448" alt="3" src="https://github.com/user-attachments/assets/04291c8a-0ee4-4ac6-bb49-0178079943b7" />
 
 ### Update Ticket Priority
-*A potentially unsafe link has been removed*
 
+<img width="1593" height="895" alt="4" src="https://github.com/user-attachments/assets/b44e0261-aa40-4bff-8007-5dcd2534061c" />
 ### Assign Ticket to Level 1 Support
-*A potentially unsafe link has been removed*
+
+<img width="1594" height="897" alt="5" src="https://github.com/user-attachments/assets/743c75f0-64f9-439c-91b5-adb4232f9ba1" />
 
 ### Assign Ticket to Agent
-*A potentially unsafe link has been removed*
+
+<img width="812" height="457" alt="6" src="https://github.com/user-attachments/assets/cea9df2c-e4ba-435d-ba02-3d12efbb8605" />
 
 ### Knowledge Base Research
-*A potentially unsafe link has been removed*
+
+<img width="810" height="454" alt="9" src="https://github.com/user-attachments/assets/fb6368f0-b62b-4b97-ad27-918585ae7f54" />
 
 ### Restore Deleted File
-*A potentially unsafe link has been removed*
+<img width="804" height="451" alt="8" src="https://github.com/user-attachments/assets/6676a3bf-bdaa-448d-aa55-06caceb6f06f" />
 
 ### Resolve and Close Ticket
-*A potentially unsafe link has been removed*
+
 
 Thank you for taking the time to review my work.
 - **Email:** booneqadir@gmail.com  
